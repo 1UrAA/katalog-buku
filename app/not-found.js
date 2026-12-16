@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+// Tampilan yang diberikan Next.js jika halaman atau data yang diminta tidak ada.
 export default function TidakDitemukan() {
   return (
     <div className="space-y-3">
